@@ -14,8 +14,8 @@ If this is the case, you need to find where ImageMagick is installed.  If you in
 To create the combined image, add the correct path after the `-m` option on the command line.
 
 
-Minimum requirements for plotting
----------------------------------
+Minimum requirements for plotting HI contours on an optical image
+-----------------------------------------------------------------
 
 #### Source catalog with the following properties:
 
