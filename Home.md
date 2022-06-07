@@ -30,7 +30,7 @@ Catalog contents:
 
 #### Moment0 FITS file with the following properties:
 
-Naming scheme: <catalog_name>\_cubelets/<catalog_name>_<id>_mom0.fits
+Naming scheme: <catalogname>\_cubelets/<catalogname>_\<id\>_mom0.fits
 
 FITS header contents (these may be non-standard for mom0 maps, but are required for estimating meaningful column density contours):
 * SPECSYS or VELREF to refer to the spectral coord system of the original data
