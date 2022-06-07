@@ -22,7 +22,7 @@ Minimum requirements for plotting HI contours on an optical image
 Naming scheme: \<catalogname\>_cat.txt
 
 Catalog contents:
-* A commented header similar enough to SoFiA in that the header starts on line 18. (Need to work on making this more flexible!)
+* A commented header similar enough to SoFiA in that the header starts on line 18. (Need to work on making this more flexible!).  A sample can be found [here](https://github.com/kmhess/SoFiA-image-pipeline/files/8852385/minimum_reqs_cat.txt).
 * The following column names: `id`, `name`, `ra`, `dec`, `x`, `y`, `x_min`, `y_min`, `x_max`, `y_max`, `rms`, and <one of `freq`,`v_opt`,`v_rad`, or `v_app`>.
   * `ra`, `dec` are in decimal degrees (float).
   * `x`, `y` is the source center in pixels (float).
