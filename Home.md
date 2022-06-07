@@ -22,7 +22,7 @@ Minimum requirements for plotting HI contours on an optical image
 Naming scheme: \<catalogname\>_cat.txt
 
 Catalog contents:
-* A commented header similar enough to SoFiA in that the data starts on line 18. (Need to work on making this more flexible!)
+* A commented header similar enough to SoFiA in that the header starts on line 18. (Need to work on making this more flexible!)
 * The following column names: id, name, ra, dec, x, y, x_min, y_min, x_max, y_max, rms.
   * ra, dec are in decimal degrees (float)
   * x, y is the source center in pixels (float)
@@ -36,3 +36,6 @@ FITS header contents (these may be non-standard for mom0 maps, but are required 
 * SPECSYS or VELREF to refer to the spectral coord system of the original data
 * CTYPE3 to determine the spectral units of the original data
   * If a cubelet is provided the coordinate system is determined from that so ctype3 isn't needed in a mom0 map. Alternatively, could determine this from the catalog column names (e.g the existence of 'freq', 'v_opt', 'v_rad', or 'v_app' to indicate the center of the galaxy.
+
+#### Command line arguments:
+* `-cw <channel width in native data units>`. This can be of the original data, or simply the km/s or Hz over which the HI column density should be calculated for a given signal-to-noise (which can be specified with `-snr`)
