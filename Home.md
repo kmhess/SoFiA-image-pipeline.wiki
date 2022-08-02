@@ -3,7 +3,7 @@ Welcome to the SoFiA Image Pipeline wiki!
 Troubleshooting
 ---------------
 
-#### The `-m` option doesn't produce a combined image.
+### The `-m` option doesn't produce a combined image.
 
 Try typing `which convert`.  If you have karma/kvis installed (common for viewing HI radio cubes), then it may return: \
 `/usr/local/karma/bin/convert`
@@ -12,6 +12,12 @@ If this is the case, you need to find where ImageMagick is installed.  If you in
 `/usr/local/Cellar/imagemagick/7.1.0-13/bin/convert`
 
 To create the combined image, add the correct path after the `-m` option on the command line.
+
+
+### The mask is not being plotted on the Position-Velocity Diagram
+
+Try installing the latest version of [pvextractor](https://github.com/radio-astro-tools/pvextractor) from github (as of this note 2 Aug 2022, 0.4 is needed but not available through pypi): \
+`python3 -m pip install git+https://github.com/radio-astro-tools/pvextractor`
 
 
 Minimum requirements for plotting HI contours on an optical image
