@@ -46,3 +46,8 @@ FITS header contents (these may be non-standard for mom0 maps, but are required 
 
 #### Command line arguments:
 * `-cw <channel width in native data units>`. This can be the channel width of the original data, or simply the km/s or Hz over which the HI column density should be calculated for a given signal-to-noise (which can be specified with `-snr`). Noise value is taken from the `rms` column of the catalog.
+
+
+Known citations to the SoFiA Image Pipeline software
+-----------------------------------------------------------------
+* Glowacki M., Albrow L., Reynolds T., Elson E., Mahony E.~K., Allison J.~R., 2024, MNRAS, 529, 3469. [doi:10.1093/mnras/stae684](https://ui.adsabs.harvard.edu/abs/2024MNRAS.529.3469G/abstract)
