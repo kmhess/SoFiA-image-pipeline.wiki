@@ -50,4 +50,5 @@ FITS header contents (these may be non-standard for mom0 maps, but are required 
 
 Known citations to the SoFiA Image Pipeline software
 -----------------------------------------------------------------
-* Glowacki M., Albrow L., Reynolds T., Elson E., Mahony E.~K., Allison J.~R., 2024, MNRAS, 529, 3469. [doi:10.1093/mnras/stae684](https://ui.adsabs.harvard.edu/abs/2024MNRAS.529.3469G/abstract)
+* _A serendipitous discovery of H I-rich galaxy groups with MeerKAT_, Glowacki M., Albrow L., Reynolds T., Elson E., Mahony E.~K., Allison J.~R., 2024, MNRAS, 529, 3469. [doi:10.1093/mnras/stae684](https://ui.adsabs.harvard.edu/abs/2024MNRAS.529.3469G/abstract)
+  
