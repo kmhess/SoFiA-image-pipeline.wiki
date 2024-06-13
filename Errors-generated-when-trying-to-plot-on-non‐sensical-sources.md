@@ -2,6 +2,7 @@ Note, it's not clear whether it is worth while to catch errors for sources that 
 
 
 ### Velocity field fails for a SoFiA source that is not real:
+On UGC7012 test case:
 ```
 	Making velocity field.
 Traceback (most recent call last):
