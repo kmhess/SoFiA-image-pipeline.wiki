@@ -25,7 +25,7 @@ Minimum requirements for plotting HI contours on an optical image
 
 #### Source catalog with the following properties:
 
-Naming scheme: \<catalogname\>_cat.txt
+Naming scheme: \<catalogname\>_cat.txt or \<catalogname\>_cat.xml
 
 Catalog contents:
 * A commented header similar enough to SoFiA in that the header starts on line 18. (Need to work on making this more flexible!).  A sample can be found [here](https://github.com/kmhess/SoFiA-image-pipeline/files/8852385/minimum_reqs_cat.txt).
